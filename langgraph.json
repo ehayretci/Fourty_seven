@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "node_version": "20",
+  "env": ".env.local",
+  "graphs": {
+    "agent": "./src/lib/agents/draft-graph.ts:graph"
+  }
+}
